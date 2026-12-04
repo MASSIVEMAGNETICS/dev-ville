@@ -9,7 +9,7 @@
       "ok": true
     },
     "frontier_radar_health": {
-      "detail": "healthy=True sources=3 errors=0",
+      "detail": "healthy=True sources=2 errors=12",
       "ok": true
     },
     "immutable_anchor_existence": {
